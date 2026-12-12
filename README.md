@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="assets/banner.jpg" alt="‌banner" width="100%" />
+  <img src="images/banner.jpg" alt="‌banner" width="100%" />
 </p>
 
 # Ceiling Light
@@ -53,15 +53,15 @@ The printable files are available on Printables:
 
 ## Project Photos
 
+### Electronics & Assembly
+
+![Internal Electronics](images/electronics.jpg)
+
 ### Installation
 
 <!-- Replace with your actual image paths -->
 
 ![Ceiling Light Installation](images/installation.jpg)
-
-### Electronics & Assembly
-
-![Internal Electronics](images/electronics.jpg)
 
 ### Final Result
 
