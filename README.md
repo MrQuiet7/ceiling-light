@@ -46,7 +46,7 @@ The 3D-printed enclosure is designed to house the electronics discreetly inside 
 
 The printable files are available on Printables:
 
-**[Download 3D Files on Printables](YOUR_PRINTABLES_LINK)**
+**[Download 3D Files on Printables](https://www.printables.com/model/1953009-ceiling-light)**
 
 - Format: STL
 - Purpose: Electronics enclosure
