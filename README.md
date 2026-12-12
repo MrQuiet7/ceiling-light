@@ -36,6 +36,7 @@ Using an ESP32-C3 microcontroller and a relay module, the system enables wireles
 | Microcontroller | ESP32-C3 Super Mini |
 | Firmware | HomeSpan |
 | Relay | JQC-3F 05VDC |
+| Power source | Hi-Link HLK-PM01 |
 | Connectivity | 2.4 GHz Wi-Fi |
 | Platform | Apple HomeKit |
 
