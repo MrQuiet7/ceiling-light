@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="assets/banner.jpg" alt="‌banner" width="100%" />
+</p>
+
 # Ceiling Light
 
 ### Smart Home Integration · ESP32-C3 · Apple HomeKit
